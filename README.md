@@ -6,7 +6,7 @@
 
 *YOLOv8 detection → custom ByteTrack-style tracker → Streamlit analytics dashboard*
 
-[![CI](https://github.com/HarshaVardhan3002/Object_tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/HarshaVardhan3002/Object_tracker/actions/workflows/ci.yml)
+[![CI](https://github.com/HV3002/Object_tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/HV3002/Object_tracker/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![YOLOv8](https://img.shields.io/badge/Detector-YOLOv8-00FFFF?logo=ultralytics)](https://github.com/ultralytics/ultralytics)
@@ -108,7 +108,7 @@ Object_tracker/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/HarshaVardhan3002/Object_tracker.git
+git clone https://github.com/HV3002/Object_tracker.git
 cd Object_tracker
 pip install -r requirements.txt
 ```
@@ -179,4 +179,4 @@ The suite covers the full tracker / analytics stack without requiring YOLOv8 wei
 
 ---
 
-Built with ❤️ by **Sai Harshavardhan** ([@HarshaVardhan3002](https://github.com/HarshaVardhan3002)). If this is useful to you, a ⭐ on the repo means a lot.
+Built with ❤️ by **Sai Harshavardhan** ([@HV3002](https://github.com/HV3002)). If this is useful to you, a ⭐ on the repo means a lot.
